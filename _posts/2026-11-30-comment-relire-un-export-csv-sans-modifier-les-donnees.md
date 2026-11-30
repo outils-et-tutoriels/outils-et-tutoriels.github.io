@@ -2,14 +2,12 @@
 layout: post
 title: "Comment relire un export CSV sans modifier les données"
 description: "Une méthode de revue CSV en lecture seule pour repérer les anomalies, garder la source intacte et transmettre un export fiable."
-date: 2026-11-30 04:33:08 +0000
+date: 2026-11-30 04:40:27 +0000
 categories: [outils, tutoriels]
 tags: [csv, donnees, controle, outils-en-ligne]
 canonical_url: ""
 image: "/assets/img/posts/2026-11-30-comment-relire-un-export-csv-sans-modifier-les-donnees/cover-318fa3d8f194.webp"
 ---
-
-# Comment relire un export CSV sans modifier les données
 
 Pour relire un export CSV sans risquer d’en modifier le contenu, gardez le fichier source intact et ouvrez une copie uniquement pour l’exploration. Avec un visualiseur, un filtre et un tri en lecture, vous pouvez repérer les lignes atypiques puis noter les corrections à demander — sans transformer par accident le fichier qui doit être transmis.
 
