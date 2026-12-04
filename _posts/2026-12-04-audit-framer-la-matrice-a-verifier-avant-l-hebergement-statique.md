@@ -35,7 +35,7 @@ Avant de choisir un hébergeur, créez une ligne par élément important de votr
 | Formulaire, analytics, consentement | destinataire et événement de test | prospect ou mesure perdus | choisir un endpoint et refaire un envoi d’essai |
 | SEO et redirections | title, description, canonique, anciennes URLs | perte de trafic ou liens cassés | publier une table de redirections avant le DNS |
 
-Cette matrice donne également un langage commun à la personne qui conçoit, à celle qui déploie et au client qui valide. Pour la partie mouvement, notre [carte des dépendances lors d’une remise Framer](https://outils-et-tutoriels.github.io/2026/11/22/exporter-un-site-framer-pour-une-remise-developpeur-la-carte-des-dependances/) aide à repérer ce qui ne doit pas rester implicite.
+Cette matrice donne également un langage commun à la personne qui conçoit, à celle qui déploie et au client qui valide. Pour la partie mouvement, une carte des dépendances lors d’une remise Framer aide à repérer ce qui ne doit pas rester implicite.
 
 ![Checklist visuelle des éléments à conserver dans un export Framer](/assets/img/posts/2026-12-04-audit-framer-la-matrice-a-verifier-avant-l-hebergement-statique/image-02-0ad50e16752d.webp)
 
