@@ -9,8 +9,6 @@ canonical_url: ""
 image: "/assets/img/posts/2026-12-12-quel-produit-shopify-scanner-en-3d-en-premier/cover-f4a52bd34b7f.webp"
 ---
 
-# Quel produit Shopify scanner en 3D en premier ?
-
 Le bon premier produit Shopify à scanner en 3D n’est pas forcément votre best-seller : c’est celui dont la forme, l’échelle ou la matière restent difficiles à comprendre sur des photos, tout en étant assez simple à capturer proprement. Commencez avec un seul SKU stable, testez la capture et le rendu sur votre thème, puis décidez avec des preuves plutôt qu’avec une promesse de conversion.
 
 Un modèle 3D peut aider un client à examiner un objet sous plusieurs angles ; Shopify explique que ce média peut mieux transmettre taille, échelle et détails, à condition que le thème le prenne en charge. L’application [Supra 3D Capture](https://supra-3d-capture.sktch.io/) propose précisément ce trajet : une série de photos guidées au téléphone, une reconstruction photogrammétrique, puis un GLB publiable dans Shopify.
