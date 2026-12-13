@@ -2,7 +2,7 @@
 layout: post
 title: "Retirer une variante Shopify sans effacer les bonnes données"
 description: "Une méthode simple pour arrêter une variante Shopify, conserver les preuves utiles et éviter de modifier les bons produits par erreur."
-date: 2026-12-13 20:40:40 +0000
+date: 2026-12-13 20:41:25 +0000
 categories: [outils, tutoriels]
 tags: [shopify, catalogue-produit, variantes, gestion-e-commerce]
 canonical_url: ""
