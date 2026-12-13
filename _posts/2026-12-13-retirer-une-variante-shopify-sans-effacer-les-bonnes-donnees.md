@@ -2,7 +2,7 @@
 layout: post
 title: "Retirer une variante Shopify sans effacer les bonnes données"
 description: "Une méthode simple pour arrêter une variante Shopify, conserver les preuves utiles et éviter de modifier les bons produits par erreur."
-date: 2026-12-13 20:32:52 +0000
+date: 2026-12-13 20:40:40 +0000
 categories: [outils, tutoriels]
 tags: [shopify, catalogue-produit, variantes, gestion-e-commerce]
 canonical_url: ""
@@ -49,7 +49,7 @@ Utilisez ce mini-protocole :
 3. Prélevez trois cas différents : un produit simple, un produit à plusieurs variantes et une référence à faible stock.
 4. Définissez une seule transformation par tâche. Si vous devez aussi mettre à jour les tags, faites-en une seconde tâche documentée.
 
-Cette séparation rend l'erreur lisible et le retour arrière réaliste. Elle est particulièrement utile si vous préparez ensuite une mise à jour plus large, comme celle des [matériaux Etsy en masse](https://outils-et-tutoriels.github.io/2026/12/12/mettre-a-jour-les-materiaux-etsy-en-masse-sans-effacer-les-bonnes-informations/) : l'outil peut changer, mais la discipline du périmètre reste la même.
+Cette séparation rend l'erreur lisible et le retour arrière réaliste. Elle est particulièrement utile si vous préparez ensuite une mise à jour de catalogue plus large : l'outil peut changer, mais la discipline du périmètre reste la même.
 
 ## Tester le résultat comme un client et comme le support
 
