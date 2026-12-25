@@ -2,14 +2,12 @@
 layout: post
 title: "Photos produit, stock ou IA : choisir les images d’un article Shopify"
 description: "Choisissez photo produit, image de contexte ou visuel IA selon la promesse, le produit et le niveau de preuve d’un article Shopify."
-date: 2026-12-25 10:28:18 +0000
+date: 2026-12-25 10:35:20 +0000
 categories: [outils, tutoriels]
 tags: [shopify, contenu-ecommerce, images, seo, ia]
 canonical_url: ""
 image: "/assets/img/posts/2026-12-25-photos-produit-stock-ou-ia-choisir-les-images-d-un-article-shopify/cover-26cad25fd0bf.webp"
 ---
-
-# Photos produit, stock ou IA : choisir les images d’un article Shopify
 
 Pour un article Shopify, la bonne image n’est pas automatiquement la plus jolie : c’est celle qui aide le lecteur à comprendre l’offre sans créer de doute. Utilisez la photo produit quand le détail doit être prouvé, une image de contexte quand vous expliquez un usage, et une illustration IA quand il faut rendre une idée ou une étape visible. **Supra Blog Automation** permet précisément de choisir ces trois sources, puis de publier tout de suite ou de conserver un brouillon pour contrôle.
 
